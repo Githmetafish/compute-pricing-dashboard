@@ -3020,6 +3020,26 @@
     "frequency": "weekly"
   },
   {
+    "date": "2026-12-07",
+    "platform": "CoreWeave",
+    "sku": "B200",
+    "mode": "on-demand",
+    "price": 14.38,
+    "supply": 0,
+    "discount": 0,
+    "frequency": "weekly"
+  },
+  {
+    "date": "2026-12-07",
+    "platform": "CoreWeave",
+    "sku": "B200",
+    "mode": "spot",
+    "price": 5.01,
+    "supply": 0,
+    "discount": 0.6515994436717664,
+    "frequency": "weekly"
+  },
+  {
     "date": "2026-07-06",
     "platform": "GCP Spot us-central1",
     "sku": "B200",
@@ -4530,6 +4550,16 @@
     "frequency": "daily"
   },
   {
+    "date": "2026-12-07",
+    "platform": "GCP Spot us-central1",
+    "sku": "B200",
+    "mode": "spot",
+    "price": 5.4496,
+    "supply": 0,
+    "discount": 0.4362093937512932,
+    "frequency": "daily"
+  },
+  {
     "date": "2026-07-06",
     "platform": "GCP Spot us-east5",
     "sku": "B200",
@@ -6040,6 +6070,16 @@
     "frequency": "daily"
   },
   {
+    "date": "2026-12-07",
+    "platform": "GCP Spot us-east5",
+    "sku": "B200",
+    "mode": "spot",
+    "price": 1.4499,
+    "supply": 0,
+    "discount": 0.85,
+    "frequency": "daily"
+  },
+  {
     "date": "2026-07-06",
     "platform": "GCP Spot us-west4",
     "sku": "B200",
@@ -7550,6 +7590,16 @@
     "frequency": "daily"
   },
   {
+    "date": "2026-12-07",
+    "platform": "GCP Spot us-west4",
+    "sku": "B200",
+    "mode": "spot",
+    "price": 1.4499,
+    "supply": 0,
+    "discount": 0.85,
+    "frequency": "daily"
+  },
+  {
     "date": "2026-07-06",
     "platform": "Lambda",
     "sku": "B200",
@@ -9060,6 +9110,16 @@
     "frequency": "weekly"
   },
   {
+    "date": "2026-12-07",
+    "platform": "Lambda",
+    "sku": "B200",
+    "mode": "on-demand",
+    "price": 7.79,
+    "supply": 0,
+    "discount": 0,
+    "frequency": "weekly"
+  },
+  {
     "date": "2026-07-06",
     "platform": "RunPod",
     "sku": "B200",
@@ -10561,6 +10621,16 @@
   },
   {
     "date": "2026-12-06",
+    "platform": "RunPod",
+    "sku": "B200",
+    "mode": "secure",
+    "price": 8.99,
+    "supply": 0,
+    "discount": 0,
+    "frequency": "daily"
+  },
+  {
+    "date": "2026-12-07",
     "platform": "RunPod",
     "sku": "B200",
     "mode": "secure",
@@ -12040,6 +12110,16 @@
     "frequency": "daily"
   },
   {
+    "date": "2026-12-07",
+    "platform": "Vast.ai",
+    "sku": "B200",
+    "mode": "market",
+    "price": 8.750520833333333,
+    "supply": 6,
+    "discount": 0,
+    "frequency": "daily"
+  },
+  {
     "date": "2026-07-06",
     "platform": "RunPod",
     "sku": "H100 NVL",
@@ -13541,6 +13621,16 @@
   },
   {
     "date": "2026-12-06",
+    "platform": "RunPod",
+    "sku": "H100 NVL",
+    "mode": "secure",
+    "price": 3.19,
+    "supply": 0,
+    "discount": 0,
+    "frequency": "daily"
+  },
+  {
+    "date": "2026-12-07",
     "platform": "RunPod",
     "sku": "H100 NVL",
     "mode": "secure",
@@ -15000,6 +15090,16 @@
     "frequency": "daily"
   },
   {
+    "date": "2026-12-07",
+    "platform": "Vast.ai",
+    "sku": "H100 NVL",
+    "mode": "market",
+    "price": 2.815185185185185,
+    "supply": 12,
+    "discount": 0,
+    "frequency": "daily"
+  },
+  {
     "date": "2026-07-06",
     "platform": "CoreWeave",
     "sku": "H100 SXM",
@@ -18011,6 +18111,26 @@
   },
   {
     "date": "2026-12-06",
+    "platform": "CoreWeave",
+    "sku": "H100 SXM",
+    "mode": "spot",
+    "price": 2.78,
+    "supply": 0,
+    "discount": 0.6555142503097894,
+    "frequency": "weekly"
+  },
+  {
+    "date": "2026-12-07",
+    "platform": "CoreWeave",
+    "sku": "H100 SXM",
+    "mode": "on-demand",
+    "price": 8.07,
+    "supply": 0,
+    "discount": 0,
+    "frequency": "weekly"
+  },
+  {
+    "date": "2026-12-07",
     "platform": "CoreWeave",
     "sku": "H100 SXM",
     "mode": "spot",
@@ -19530,6 +19650,16 @@
     "frequency": "daily"
   },
   {
+    "date": "2026-12-07",
+    "platform": "GCP Spot us-central1",
+    "sku": "H100 SXM",
+    "mode": "spot",
+    "price": 5.5448,
+    "supply": 0,
+    "discount": 0,
+    "frequency": "daily"
+  },
+  {
     "date": "2026-07-06",
     "platform": "GCP Spot us-east5",
     "sku": "H100 SXM",
@@ -21040,6 +21170,16 @@
     "frequency": "daily"
   },
   {
+    "date": "2026-12-07",
+    "platform": "GCP Spot us-east5",
+    "sku": "H100 SXM",
+    "mode": "spot",
+    "price": 3.9851,
+    "supply": 0,
+    "discount": 0.12800420415100444,
+    "frequency": "daily"
+  },
+  {
     "date": "2026-07-06",
     "platform": "GCP Spot us-west4",
     "sku": "H100 SXM",
@@ -22547,6 +22687,16 @@
     "price": 3.0449,
     "supply": 0,
     "discount": 0.2751551445083402,
+    "frequency": "daily"
+  },
+  {
+    "date": "2026-12-07",
+    "platform": "GCP Spot us-west4",
+    "sku": "H100 SXM",
+    "mode": "spot",
+    "price": 3.0449,
+    "supply": 0,
+    "discount": 0.333733156312111,
     "frequency": "daily"
   },
   {
@@ -24060,6 +24210,16 @@
     "frequency": "weekly"
   },
   {
+    "date": "2026-12-07",
+    "platform": "Lambda",
+    "sku": "H100 SXM",
+    "mode": "on-demand",
+    "price": 4.69,
+    "supply": 0,
+    "discount": 0,
+    "frequency": "weekly"
+  },
+  {
     "date": "2026-07-06",
     "platform": "RunPod",
     "sku": "H100 SXM",
@@ -25561,6 +25721,16 @@
   },
   {
     "date": "2026-12-06",
+    "platform": "RunPod",
+    "sku": "H100 SXM",
+    "mode": "secure",
+    "price": 4.39,
+    "supply": 0,
+    "discount": 0,
+    "frequency": "daily"
+  },
+  {
+    "date": "2026-12-07",
     "platform": "RunPod",
     "sku": "H100 SXM",
     "mode": "secure",
@@ -27010,6 +27180,16 @@
     "frequency": "daily"
   },
   {
+    "date": "2026-12-07",
+    "platform": "Vast.ai",
+    "sku": "H100 SXM",
+    "mode": "market",
+    "price": 2.1622222222222223,
+    "supply": 6,
+    "discount": 0,
+    "frequency": "daily"
+  },
+  {
     "date": "2026-07-06",
     "platform": "CoreWeave",
     "sku": "H200 SXM",
@@ -30030,6 +30210,26 @@
     "frequency": "weekly"
   },
   {
+    "date": "2026-12-07",
+    "platform": "CoreWeave",
+    "sku": "H200 SXM",
+    "mode": "on-demand",
+    "price": 8.14,
+    "supply": 0,
+    "discount": 0,
+    "frequency": "weekly"
+  },
+  {
+    "date": "2026-12-07",
+    "platform": "CoreWeave",
+    "sku": "H200 SXM",
+    "mode": "spot",
+    "price": 2.96,
+    "supply": 0,
+    "discount": 0.6363636363636365,
+    "frequency": "weekly"
+  },
+  {
     "date": "2026-07-06",
     "platform": "GCP Spot us-central1",
     "sku": "H200 SXM",
@@ -31540,6 +31740,16 @@
     "frequency": "daily"
   },
   {
+    "date": "2026-12-07",
+    "platform": "GCP Spot us-central1",
+    "sku": "H200 SXM",
+    "mode": "spot",
+    "price": 5.586,
+    "supply": 0,
+    "discount": 0,
+    "frequency": "daily"
+  },
+  {
     "date": "2026-07-06",
     "platform": "RunPod",
     "sku": "H200 SXM",
@@ -33041,6 +33251,16 @@
   },
   {
     "date": "2026-12-06",
+    "platform": "RunPod",
+    "sku": "H200 SXM",
+    "mode": "secure",
+    "price": 5.29,
+    "supply": 0,
+    "discount": 0,
+    "frequency": "daily"
+  },
+  {
+    "date": "2026-12-07",
     "platform": "RunPod",
     "sku": "H200 SXM",
     "mode": "secure",
@@ -34535,6 +34755,16 @@
     "sku": "H200 SXM",
     "mode": "market",
     "price": 3.9477339181286544,
+    "supply": 8,
+    "discount": 0,
+    "frequency": "daily"
+  },
+  {
+    "date": "2026-12-07",
+    "platform": "Vast.ai",
+    "sku": "H200 SXM",
+    "mode": "market",
+    "price": 3.9480994152046778,
     "supply": 8,
     "discount": 0,
     "frequency": "daily"
