@@ -12754,8 +12754,8 @@
     "platform": "Vast.ai",
     "sku": "B200",
     "mode": "market",
-    "price": 8.022708333333332,
-    "supply": 18,
+    "price": 7.5010416666666675,
+    "supply": 23,
     "discount": 0,
     "frequency": "daily"
   },
@@ -15894,8 +15894,8 @@
     "platform": "Vast.ai",
     "sku": "H100 NVL",
     "mode": "market",
-    "price": 3.116296296296296,
-    "supply": 7,
+    "price": 3.375555555555555,
+    "supply": 8,
     "discount": 0,
     "frequency": "daily"
   },
@@ -28624,8 +28624,8 @@
     "platform": "Vast.ai",
     "sku": "H100 SXM",
     "mode": "market",
-    "price": 3.401333333333333,
-    "supply": 13,
+    "price": 2.4026666666666667,
+    "supply": 11,
     "discount": 0,
     "frequency": "daily"
   },
@@ -36605,7 +36605,7 @@
     "sku": "H200 SXM",
     "mode": "market",
     "price": 4.080190058479532,
-    "supply": 12,
+    "supply": 11,
     "discount": 0,
     "frequency": "daily"
   }
